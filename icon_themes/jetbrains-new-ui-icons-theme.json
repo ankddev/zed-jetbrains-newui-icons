@@ -21,9 +21,20 @@
                 "hpp": "hpp",
                 "mod": "goMod",
                 "sum": "goSum",
-                "work": "goWork"
+                "work": "goWork",
+                "m": "objc",
+                "mm": "objcpp",
+                "applescript": "applescript",
+                "scpt": "applescript",
+                "x": "logos",
+                "xi": "logos",
+                "xm": "logosCpp",
+                "xmi": "logosCpp"
             },
             "file_icons": {
+                "applescript": {
+                    "path": "./icons/applescript_dark.svg"
+                },
                 "c": {
                     "path": "./icons/c_dark.svg"
                 },
@@ -108,11 +119,23 @@
                 "kotlin": {
                     "path": "./icons/kotlin_dark.svg"
                 },
+                "logos": {
+                    "path": "./icons/logos_dark.svg"
+                },
+                "logosCpp": {
+                    "path": "./icons/logosCpp_dark.svg"
+                },
                 "lua": {
                     "path": "./icons/lua.svg"
                 },
                 "makefile": {
                     "path": "./icons/makefile_dark.svg"
+                },
+                "objc": {
+                    "path": "./icons/objc_dark.svg"
+                },
+                "objcpp": {
+                    "path": "./icons/objcpp_dark.svg"
                 },
                 "php": {
                     "path": "./icons/php_dark.svg"
@@ -179,9 +202,20 @@
                 "hpp": "hpp",
                 "mod": "goMod",
                 "sum": "goSum",
-                "work": "goWork"
+                "work": "goWork",
+                "m": "objc",
+                "mm": "objcpp",
+                "applescript": "applescript",
+                "scpt": "applescript",
+                "x": "logos",
+                "xi": "logos",
+                "xm": "logosCpp",
+                "xmi": "logosCpp"
             },
             "file_icons": {
+                "applescript": {
+                    "path": "./icons/applescript.svg"
+                },
                 "c": {
                     "path": "./icons/c.svg"
                 },
@@ -266,11 +300,23 @@
                 "kotlin": {
                     "path": "./icons/kotlin.svg"
                 },
+                "logos": {
+                    "path": "./icons/logos.svg"
+                },
+                "logosCpp": {
+                    "path": "./icons/logosCpp.svg"
+                },
                 "lua": {
                     "path": "./icons/lua.svg"
                 },
                 "makefile": {
                     "path": "./icons/makefile.svg"
+                },
+                "objc": {
+                    "path": "./icons/objc.svg"
+                },
+                "objcpp": {
+                    "path": "./icons/objcpp.svg"
                 },
                 "php": {
                     "path": "./icons/php.svg"
