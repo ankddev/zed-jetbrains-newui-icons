@@ -21,9 +21,14 @@
                 "hpp": "hpp",
                 "mod": "goMod",
                 "sum": "goSum",
-                "work": "goWork"
+                "work": "goWork",
+                "ino": "arduino",
+                "pde": "arduino"
             },
             "file_icons": {
+                "arduino": {
+                    "path": "./icons/arduino_dark.svg"
+                },
                 "c": {
                     "path": "./icons/c_dark.svg"
                 },
@@ -179,9 +184,14 @@
                 "hpp": "hpp",
                 "mod": "goMod",
                 "sum": "goSum",
-                "work": "goWork"
+                "work": "goWork",
+                "ino": "arduino",
+                "pde": "arduino"
             },
             "file_icons": {
+                "arduino": {
+                    "path": "./icons/arduino.svg"
+                },
                 "c": {
                     "path": "./icons/c.svg"
                 },
